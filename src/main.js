@@ -15,7 +15,7 @@ app.innerHTML = `
         id="flowerModel"
         class="flower-viewer"
         src="https://favlbdmmpyeubdfdjrpk.supabase.co/storage/v1/object/public/ar-models/rose_colorida.glb"
-        ios-src="https://favlbdmmpyeubdfdjrpk.supabase.co/storage/v1/object/public/ar-models/rose_colorida.usdz"
+        ios-src="https://murilloeduardo323.github.io/Projeto-AR/rose_colorida.usdz"
         alt="Flor em modelo 3D"
         camera-controls
         touch-action="pan-y"
