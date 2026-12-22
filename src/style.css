@@ -17,7 +17,7 @@ body {
   min-height: 100vh;
   background-color: #f7eeee;
   background-image:
-    linear-gradient(rgba(247, 238, 238, 0.68), rgba(247, 238, 238, 0.68)),
+    linear-gradient(rgba(247, 238, 238, 0.38), rgba(247, 238, 238, 0.38)),
     url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
   background-position: center;
   background-size: cover;
@@ -44,7 +44,7 @@ button {
   display: flex;
   flex-direction: column;
   background-image:
-    linear-gradient(rgba(247, 238, 238, 0.76), rgba(247, 238, 238, 0.76)),
+    linear-gradient(rgba(247, 238, 238, 0.45), rgba(247, 238, 238, 0.45)),
     url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
   background-position: center;
   background-size: cover;
@@ -56,7 +56,8 @@ button {
   z-index: 1;
   padding: 28px 18px 24px;
   border-radius: 26px;
-  background: #f5dadd;
+  background: rgba(245, 218, 221, 0.72);
+  backdrop-filter: blur(8px);
   text-align: center;
   margin-bottom: 24px;
 }
@@ -97,14 +98,15 @@ button {
   overflow: hidden;
   border: 1px solid #d9a2ab;
   border-radius: 26px;
-  background: #ffffff;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
 }
 
 .flower-viewer {
   width: 100%;
   height: clamp(330px, 55vh, 430px);
   display: block;
-  background: #f1cdd2;
+  background: rgba(241, 205, 210, 0.35);
 }
 
 model-viewer {
@@ -114,7 +116,7 @@ model-viewer {
 .flower-message {
   padding: 25px 26px 28px;
   text-align: center;
-  background: #fff8f7;
+  background: rgba(255, 248, 247, 0.78);
 }
 
 .flower-eyebrow {
@@ -225,7 +227,8 @@ footer {
   padding: 18px;
   border-radius: 18px;
   color: #743644;
-  background: #e9bec5;
+  background: rgba(233, 190, 197, 0.72);
+  backdrop-filter: blur(8px);
   font-size: 11px;
   letter-spacing: 1px;
   text-align: center;

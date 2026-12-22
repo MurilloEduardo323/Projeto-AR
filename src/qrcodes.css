@@ -1,0 +1,222 @@
+/* Página de QR Codes das mesas */
+
+.qr-pagina {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 18px 40px;
+}
+
+.qr-painel {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px solid var(--fio);
+  border-radius: var(--raio);
+  background: color-mix(in srgb, var(--superficie) 72%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.campo {
+  display: grid;
+  gap: 6px;
+  flex: 1;
+}
+
+.campo-curto {
+  flex: 0 0 110px;
+}
+
+.campo label {
+  font-family: var(--fonte-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--fio);
+  border-radius: var(--raio-pequeno);
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-mono);
+  font-size: 14px;
+}
+
+.campo input:focus-visible,
+.opcao input:focus-visible,
+.botao:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+.campo input:disabled {
+  opacity: 0.4;
+}
+
+.qr-linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.opcao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  font-size: 14px;
+  color: var(--texto-suave);
+  cursor: pointer;
+}
+
+.opcao input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--acento);
+}
+
+.botao {
+  margin-left: auto;
+  padding: 11px 22px;
+  border: 0;
+  border-radius: var(--raio-pequeno);
+  background: var(--botao);
+  color: var(--botao-texto);
+  font-size: 15px;
+  font-weight: 700;
+  font-stretch: 85%;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.botao:active {
+  transform: scale(0.98);
+}
+
+.qr-dica {
+  margin: 14px 2px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--texto-suave);
+}
+
+/* Cartões: sempre claros, porque vão para papel branco */
+
+.folha {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 20px 18px;
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  color: #111111;
+  text-align: center;
+}
+
+.cartao-marca {
+  font-size: 20px;
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.cartao-logo {
+  display: block;
+  max-width: 70%;
+  max-height: 44px;
+  object-fit: contain;
+}
+
+.cartao-qr {
+  width: 100%;
+  max-width: 190px;
+}
+
+.cartao-qr svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cartao-mesa {
+  padding: 4px 12px;
+  border: 1px solid #111111;
+  border-radius: 999px;
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cartao-texto {
+  max-width: 24ch;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #444444;
+}
+
+.cartao-baixar {
+  font-family: var(--fonte-mono);
+  font-size: 11px;
+  color: #777777;
+}
+
+/* Impressão: 4 cartões por A4, com linha de corte */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  .topo,
+  .qr-painel,
+  .qr-dica,
+  .cartao-baixar {
+    display: none !important;
+  }
+
+  .qr-pagina {
+    max-width: none;
+    padding: 0;
+  }
+
+  .folha {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8mm;
+    margin: 0;
+  }
+
+  .cartao {
+    justify-content: center;
+    height: 125mm;
+    border: 1px dashed #999999;
+    border-radius: 4mm;
+    break-inside: avoid;
+  }
+
+  .cartao-qr {
+    max-width: 55mm;
+  }
+}
