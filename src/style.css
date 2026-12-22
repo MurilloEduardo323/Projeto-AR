@@ -15,7 +15,13 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background: #f7eeee;
+  background-color: #f7eeee;
+  background-image:
+    linear-gradient(rgba(247, 238, 238, 0.68), rgba(247, 238, 238, 0.68)),
+    url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 button {
@@ -37,7 +43,12 @@ button {
   padding: 42px 20px 30px;
   display: flex;
   flex-direction: column;
-  background: #f7eeee;
+  background-image:
+    linear-gradient(rgba(247, 238, 238, 0.76), rgba(247, 238, 238, 0.76)),
+    url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 .love-header {
