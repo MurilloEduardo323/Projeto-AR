@@ -12,16 +12,25 @@
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
   background-color: #f7eeee;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
   background-image:
     linear-gradient(rgba(247, 238, 238, 0.38), rgba(247, 238, 238, 0.38)),
     url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
   background-position: center;
   background-size: cover;
-  background-attachment: fixed;
 }
 
 button {
@@ -29,6 +38,8 @@ button {
 }
 
 #app {
+  position: relative;
+  z-index: 1;
   width: 100%;
   min-height: 100vh;
 }
@@ -43,12 +54,6 @@ button {
   padding: 42px 20px 30px;
   display: flex;
   flex-direction: column;
-  background-image:
-    linear-gradient(rgba(247, 238, 238, 0.45), rgba(247, 238, 238, 0.45)),
-    url("../WhatsApp Image 2026-12-22 at 19.55.33.jpeg");
-  background-position: center;
-  background-size: cover;
-  background-attachment: fixed;
 }
 
 .love-header {
